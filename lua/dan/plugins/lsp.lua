@@ -1,7 +1,16 @@
 return {
-	{'neovim/nvim-lspconfig', tag = 'v2.5.0', pin = true},
-  	{'hrsh7th/cmp-nvim-lsp'},
-  	{'hrsh7th/nvim-cmp'},
-	{"williamboman/mason.nvim"},
-	{"williamboman/mason-lspconfig.nvim"},
+  	{
+    		'VonHeikemen/lsp-zero.nvim',
+    		branch = 'v2.x',
+    		dependencies = {
+      			-- LSP Support
+      			{'neovim/nvim-lspconfig'},             -- Required
+      			{'williamboman/mason.nvim'},           -- Optional
+			{'williamboman/mason-lspconfig.nvim'},
+      			-- Autocompletion
+      			{'hrsh7th/nvim-cmp'},     -- Required
+      			{'hrsh7th/cmp-nvim-lsp'}, -- Required
+      			{'L3MON4D3/LuaSnip'},     -- Required
+    		}
+  	},
 }
